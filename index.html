@@ -1,0 +1,38 @@
+<div style="background: green; padding:20px; width:300px; border-radius:20px; ">
+    
+    <h1>My Conatct Manager</h1>
+    <input type="text" id="name" placeholder="Enter Name" style="padding:5px; border-radius:10px; width:100%; "><br><br>
+    <input type="text" id="email" placeholder="Enter Email" style="padding:5px; border-radius:10px; width:100%; "><br><br>
+    <button id="btn1" style="padding: 5px; border-radius:10px; ">Add conatct</button>
+    <br><br>
+    <div>
+        <span>Ada Obi - ada@example.com</span>
+        <button>Delete</button>
+    </div>
+
+</div>
+
+<script>
+    var button1 = document.getElementById("btn1");
+    button1.addEventListener("click", function() {
+        alert("Contact added!");
+    });
+
+var name = document.getElementById("name");
+var email = document.getElementById("email");
+function alerName(){
+    var contact = document.getElementById("contact");
+    var message = `<div>
+        <span>${name.value}, Email: ${email.value}</span>
+        <button>Delete</button>
+    </div>`;
+
+    contact.innerHTML = contact.innerHTML + message;
+
+    var deleteContact = document.getElementsByClassName("conatct-delete-btn");
+    [...]
+
+    var message = name.value + "-" + email.value;
+    alert(message);
+}
+</script>
